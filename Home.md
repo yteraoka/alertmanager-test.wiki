@@ -14,3 +14,6 @@ https://harthoover.com/pretty-alertmanager-alerts-in-slack/
 
 https://github.com/cloudflare/promsaint
 
+https://daenney.github.io/2018/04/21/setting-up-alertmanager
+
+https://github.com/cloudflare/unsee
